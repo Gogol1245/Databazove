@@ -1,0 +1,34 @@
+version: 2
+
+models:
+  - name: stg_users
+    description: "Tisztított felhasználói adatok a bronze.users forrásból."
+    columns:
+      - name: user_id
+        description: "A felhasználó egyedi azonosítója."
+      - name: age
+        description: "A felhasználó korcsoportjának azonosítója."
+      - name: gender
+        description: "A felhasználó neme nagybetűs formátumban."
+      - name: occupation_id
+        description: "A foglalkozás azonosítója."
+      - name: zip_code
+        description: "A felhasználó irányítószáma."
+
+  - name: stg_ratings
+    description: "Tisztított filmértékelések és az értékelés időpontja."
+
+  - name: stg_movies
+    description: "Tisztított filmadatok, címmel és megjelenési évvel."
+
+  - name: stg_age_group
+    description: "A felhasználói korcsoportok szótára."
+
+  - name: stg_occupations
+    description: "A felhasználói foglalkozások szótára."
+
+  - name: stg_genres
+    description: "A film műfajok szótára."
+
+  - name: stg_genres_movies
+    description: "A filmek és műfajok kapcsolótáblája."

@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: rpt_movie_ratings
+    description: "Filmenkénti értékelésszám és átlagos értékelés."
+
+  - name: rpt_ratings_by_month
+    description: "Havi értékelésszám, átlagos értékelés és aktív felhasználók."
+
+  - name: rpt_ratings_by_age_group
+    description: "Értékelések és aktív felhasználók korcsoportonként."

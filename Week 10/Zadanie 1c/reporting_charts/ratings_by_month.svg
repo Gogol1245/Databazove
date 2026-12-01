@@ -1,0 +1,74 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1200" height="650" viewBox="0 0 1200 650">
+<rect width="100%" height="100%" fill="white"/>
+<style>text{font-family:Arial,sans-serif;fill:#253247}.grid{stroke:#dbe2ea;stroke-width:1}</style>
+<text x="600.0" y="40" text-anchor="middle" font-size="25" font-weight="bold">Monthly MovieLens Ratings</text>
+<text x="90" y="68" font-size="15">Rating count</text>
+<line class="grid" x1="90" y1="530.0" x2="1160" y2="530.0"/>
+<text x="78" y="535.0" text-anchor="end" font-size="12">0</text>
+<line class="grid" x1="90" y1="456.7" x2="1160" y2="456.7"/>
+<text x="78" y="461.7" text-anchor="end" font-size="12">48,377</text>
+<line class="grid" x1="90" y1="383.3" x2="1160" y2="383.3"/>
+<text x="78" y="388.3" text-anchor="end" font-size="12">96,755</text>
+<line class="grid" x1="90" y1="310.0" x2="1160" y2="310.0"/>
+<text x="78" y="315.0" text-anchor="end" font-size="12">145,133</text>
+<line class="grid" x1="90" y1="236.7" x2="1160" y2="236.7"/>
+<text x="78" y="241.7" text-anchor="end" font-size="12">193,511</text>
+<line class="grid" x1="90" y1="163.3" x2="1160" y2="163.3"/>
+<text x="78" y="168.3" text-anchor="end" font-size="12">241,889</text>
+<line class="grid" x1="90" y1="90.0" x2="1160" y2="90.0"/>
+<text x="78" y="95.0" text-anchor="end" font-size="12">290,267</text>
+<polyline fill="none" stroke="#1976d2" stroke-width="3" points="90.0,512.7 121.5,429.1 152.9,447.0 184.4,393.1 215.9,253.1 247.4,451.0 278.8,465.4 310.3,90.0 341.8,357.5 373.2,502.3 404.7,517.7 436.2,520.9 467.6,522.0 499.1,522.5 530.6,522.5 562.1,522.7 593.5,523.2 625.0,525.3 656.5,526.7 687.9,525.9 719.4,524.6 750.9,525.1 782.4,526.2 813.8,526.3 845.3,525.7 876.8,527.1 908.2,527.5 939.7,527.1 971.2,526.8 1002.6,528.0 1034.1,528.5 1065.6,527.1 1097.1,528.1 1128.5,527.2 1160.0,527.7"/>
+<circle cx="90.0" cy="512.7" r="3" fill="#1976d2"/>
+<text transform="translate(90.0,548) rotate(55)" font-size="11">2000-04</text>
+<circle cx="121.5" cy="429.1" r="3" fill="#1976d2"/>
+<circle cx="152.9" cy="447.0" r="3" fill="#1976d2"/>
+<text transform="translate(152.9,548) rotate(55)" font-size="11">2000-06</text>
+<circle cx="184.4" cy="393.1" r="3" fill="#1976d2"/>
+<circle cx="215.9" cy="253.1" r="3" fill="#1976d2"/>
+<text transform="translate(215.9,548) rotate(55)" font-size="11">2000-08</text>
+<circle cx="247.4" cy="451.0" r="3" fill="#1976d2"/>
+<circle cx="278.8" cy="465.4" r="3" fill="#1976d2"/>
+<text transform="translate(278.8,548) rotate(55)" font-size="11">2000-10</text>
+<circle cx="310.3" cy="90.0" r="3" fill="#1976d2"/>
+<circle cx="341.8" cy="357.5" r="3" fill="#1976d2"/>
+<text transform="translate(341.8,548) rotate(55)" font-size="11">2000-12</text>
+<circle cx="373.2" cy="502.3" r="3" fill="#1976d2"/>
+<circle cx="404.7" cy="517.7" r="3" fill="#1976d2"/>
+<text transform="translate(404.7,548) rotate(55)" font-size="11">2001-02</text>
+<circle cx="436.2" cy="520.9" r="3" fill="#1976d2"/>
+<circle cx="467.6" cy="522.0" r="3" fill="#1976d2"/>
+<text transform="translate(467.6,548) rotate(55)" font-size="11">2001-04</text>
+<circle cx="499.1" cy="522.5" r="3" fill="#1976d2"/>
+<circle cx="530.6" cy="522.5" r="3" fill="#1976d2"/>
+<text transform="translate(530.6,548) rotate(55)" font-size="11">2001-06</text>
+<circle cx="562.1" cy="522.7" r="3" fill="#1976d2"/>
+<circle cx="593.5" cy="523.2" r="3" fill="#1976d2"/>
+<text transform="translate(593.5,548) rotate(55)" font-size="11">2001-08</text>
+<circle cx="625.0" cy="525.3" r="3" fill="#1976d2"/>
+<circle cx="656.5" cy="526.7" r="3" fill="#1976d2"/>
+<text transform="translate(656.5,548) rotate(55)" font-size="11">2001-10</text>
+<circle cx="687.9" cy="525.9" r="3" fill="#1976d2"/>
+<circle cx="719.4" cy="524.6" r="3" fill="#1976d2"/>
+<text transform="translate(719.4,548) rotate(55)" font-size="11">2001-12</text>
+<circle cx="750.9" cy="525.1" r="3" fill="#1976d2"/>
+<circle cx="782.4" cy="526.2" r="3" fill="#1976d2"/>
+<text transform="translate(782.4,548) rotate(55)" font-size="11">2002-02</text>
+<circle cx="813.8" cy="526.3" r="3" fill="#1976d2"/>
+<circle cx="845.3" cy="525.7" r="3" fill="#1976d2"/>
+<text transform="translate(845.3,548) rotate(55)" font-size="11">2002-04</text>
+<circle cx="876.8" cy="527.1" r="3" fill="#1976d2"/>
+<circle cx="908.2" cy="527.5" r="3" fill="#1976d2"/>
+<text transform="translate(908.2,548) rotate(55)" font-size="11">2002-06</text>
+<circle cx="939.7" cy="527.1" r="3" fill="#1976d2"/>
+<circle cx="971.2" cy="526.8" r="3" fill="#1976d2"/>
+<text transform="translate(971.2,548) rotate(55)" font-size="11">2002-08</text>
+<circle cx="1002.6" cy="528.0" r="3" fill="#1976d2"/>
+<circle cx="1034.1" cy="528.5" r="3" fill="#1976d2"/>
+<text transform="translate(1034.1,548) rotate(55)" font-size="11">2002-10</text>
+<circle cx="1065.6" cy="527.1" r="3" fill="#1976d2"/>
+<circle cx="1097.1" cy="528.1" r="3" fill="#1976d2"/>
+<text transform="translate(1097.1,548) rotate(55)" font-size="11">2002-12</text>
+<circle cx="1128.5" cy="527.2" r="3" fill="#1976d2"/>
+<circle cx="1160.0" cy="527.7" r="3" fill="#1976d2"/>
+<text transform="translate(1160.0,548) rotate(55)" font-size="11">2003-02</text>
+<text x="600.0" y="635" text-anchor="middle" font-size="14">Month</text></svg>

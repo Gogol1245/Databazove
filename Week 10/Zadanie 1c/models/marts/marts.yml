@@ -1,0 +1,39 @@
+version: 2
+
+models:
+  - name: dim_user
+    description: "Felhasználói dimenzió korcsoporttal és foglalkozással."
+    columns:
+      - name: user_id
+        description: "A felhasználó azonosítója."
+      - name: age_group
+        description: "A felhasználó korcsoportjának neve."
+      - name: occupation
+        description: "A felhasználó foglalkozásának neve."
+
+  - name: dim_movie
+    description: "Film dimenzió címmel, megjelenési évvel és műfajokkal."
+
+  - name: dim_date
+    description: "A ratings adatokból képzett naptári dátumdimenzió."
+
+  - name: dim_time
+    description: "A ratings adatokból képzett napszak dimenzió."
+
+  - name: fact_rating
+    description: "Értékelésenként egy sor, a felhasználó, film, dátum és idő kulcsaival."
+    columns:
+      - name: rating_id
+        description: "Az értékelés egyedi azonosítója."
+      - name: user_id
+        description: "A felhasználói dimenzió kulcsa."
+      - name: movie_id
+        description: "A film dimenzió kulcsa."
+      - name: date_id
+        description: "A dátumdimenzió YYYYMMDD formátumú kulcsa."
+      - name: time_id
+        description: "Az idődimenzió HH24MISS formátumú kulcsa."
+      - name: rating_count
+        description: "Az adott film összes értékelésének száma."
+      - name: rating_percentage
+        description: "Az értékelés százalékos formában, ötfokú skálán."
