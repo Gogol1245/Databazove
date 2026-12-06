@@ -1,3 +1,2 @@
-# Week 7
-
-Feladatok és projektek a 7. héthez.
+# week7
+# week7
